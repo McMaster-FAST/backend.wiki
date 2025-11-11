@@ -33,16 +33,17 @@ def generate_debugging_bank(length):
         bank.append(Question(content, options, answer, difficulty))
     return bank
 
+# Compute the b parameter for the test from the proportion of correct responses (difficulty)
 def get_b_from_difficulty(difficulty, avg_theta=0):
     return avg_theta - log1p(difficulty / (1 - difficulty))
 
 def get_item_pool1(question_bank):
     return pd.DataFrame({
         "ids": [i for i in range(len(question_bank))],
-        "a": [1.0 for _ in question_bank],  # discrimination
-        "b": [get_b_from_difficulty(q.difficulty) for q in question_bank],  # difficulty
-        "c": [0.33 for _ in question_bank],  # guessing
-        "d": [1.0 for _ in question_bank],  # upper asymptote
+        "a": [1.0 for _ in question_bank],  # Discrimination: Ignore
+        "b": [get_b_from_difficulty(q.difficulty) for q in question_bank],  # Difficulty
+        "c": [0 for _ in question_bank],  # Guessing: Ignore
+        "d": [1.0 for _ in question_bank],  # Not sure what this does yet lol
     })
 
 test_bank = generate_debugging_bank(10)
@@ -67,7 +68,13 @@ def get_response(item: TestItem):
     is_correct = (user_answer == question.answer)
     return is_correct
 
+# Override the default get_response method. Should return a 
+# boolean of whether the option chosen was the answer.
 adaptive_test1.get_response = get_response
+
+# Repeatedly run the test. run_test_once() takes care of selecting 
+# the next item and updating the ability score based on the 
+# parameters provided in initialization
 while True:
     adaptive_test1.run_test_once()
     if len(adaptive_test1.item_pool.test_items) == 0:
