@@ -2,6 +2,9 @@
 **CAT:** Computerized Adaptive Testing
 
 ## Overview
+
+We are using the python library: **PyPi:** https://pypi.org/project/adaptivetesting **GitHub:** https://github.com/condecon/adaptivetesting
+
 The idea is that every user has an unknown, real "ability score". The goal is to estimate this real ability score by asking questions that will give the most information in terms of the real ability score. The ability score is updated with various methods such as Maximum Likelihood Estimation...
 
 There are also many kinds of models each with different parameters. The most common are 1PL, 2PL and 3PL.
