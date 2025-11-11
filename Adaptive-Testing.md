@@ -28,8 +28,8 @@ For MacFAST we are starting off with a 1PL model. The question difficulty is giv
 5. Termination criterion
 
 ## Item Selection Algorithm
-TODO
+TODO if we care about this
 
 ## Scoring Method
-TODO
+TODO if we care about this
 
