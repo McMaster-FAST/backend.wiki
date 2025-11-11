@@ -3,7 +3,7 @@
 We are using the python library `adaptivetesting`
 *  **PyPi:** https://pypi.org/project/adaptivetesting 
 * **GitHub:** https://github.com/condecon/adaptivetesting
-* [[wiki/CAT-Example]]
+* [[CAT-Example]]
 
 The idea is that every user has an unknown, real "ability score". The goal is to estimate this real ability score by asking questions that will give the most information in terms of the real ability score. The ability score is updated with various methods such as Maximum Likelihood Estimation...
 
