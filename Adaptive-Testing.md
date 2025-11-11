@@ -6,13 +6,13 @@ The idea is that every user has an unknown, real "ability score". The goal is to
 
 There are also many kinds of models each with different parameters. The most common are 1PL, 2PL and 3PL.
 **3PL**. Each question has parameters: 
- * *a*: Discrimination - Essentially how much information you get from a response. High discrimination means it is easy to tell the user's ability from this question.
- * *b*: Difficulty - A theta (ability score) such that a user with that ability score has a 50% chance of getting it right.
- * *c*: Guessing - Self-explanatory. The probability a user answers correctly based on chance alone. 
+ * $a$: Discrimination - Essentially how much information you get from a response. High discrimination means it is easy to tell the user's ability from this question.
+ * $b$: Difficulty - A $\theta$ (ability score) such that a user with that ability score has a 50% chance of getting it right.
+ * $c$: Guessing - Self-explanatory. The probability a user answers correctly based on chance alone. 
 
-1PL is just *b*, 2PL is just *a* and *b*.
+1PL is just $b$, 2PL is just $a$ and $b$.
 
-For MacFAST the question difficulty is given as the proportion of students who answered correctly (or incorrectly) in the past. To convert this to the correct *b* for the model we have. $b = \theta_m - \ln\lbrace\frac{p}{1 - p}\rbrace$
+For MacFAST the question difficulty is given as the proportion of students who answered correctly (or incorrectly) in the past. To convert this to the correct *b* for the model we have. $b = \theta_m - \ln(\frac{p}{1 - p})$ where $\theta_m$ is the mean ability score for the "population"
 
 ### Components of CAT
 1. Item bank calibrated with IRT
