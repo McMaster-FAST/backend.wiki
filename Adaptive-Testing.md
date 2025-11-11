@@ -12,7 +12,7 @@ There are also many kinds of models each with different parameters. The most com
 
 1PL is just *b*, 2PL is just *a* and *b*.
 
-For MacFAST the question difficulty is given as the proportion of students who answered correctly (or incorrectly) in the past. To convert this to the correct *b* for the model we have. $b = \theta_m - \ln(\frac{0}{1 - p})$
+For MacFAST the question difficulty is given as the proportion of students who answered correctly (or incorrectly) in the past. To convert this to the correct *b* for the model we have. $b = \theta_m - \ln\lbrace\frac{p}{1 - p}\rbrace$
 
 ### Components of CAT
 1. Item bank calibrated with IRT
