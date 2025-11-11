@@ -1,0 +1,25 @@
+## Terms:
+**CAT:** Computerized Adaptive Testing
+
+## Overview
+The idea is that every user has an unknown, real "ability score". The goal is to estimate this real ability score by asking questions that will give the most information in terms of the real ability score. The ability score is updated with various methods such as Maximum Likelihood Estimation...
+
+There are also many kinds of models each with different parameters. The most common are 1PL, 2PL and 3PL.
+**3PL**. Each question has parameters: 
+ * *a*: Discrimination - Essentially how much information you get from a response. High discrimination means it is easy to tell the user's ability from this question.
+ * *b*: Difficulty - A theta (ability score) such that a user with that ability score has a 50% chance of getting it right
+ * *c*: Guessing - Self-explanatory. The probability a user answers correctly based on chance alone. 
+
+### Components of CAT
+1. Item bank calibrated with IRT
+2. Ability score starting point (Typically 0)
+3. Item selection algorithm
+4. Scoring method
+5. Termination criterion
+
+## Item Selection Algorithm
+TODO
+
+## Scoring Method
+TODO
+
