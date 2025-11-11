@@ -3,7 +3,9 @@
 
 ## Overview
 
-We are using the python library: **PyPi:** https://pypi.org/project/adaptivetesting **GitHub:** https://github.com/condecon/adaptivetesting
+We are using the python library `adaptivetesting`
+*  **PyPi:** https://pypi.org/project/adaptivetesting 
+* **GitHub:** https://github.com/condecon/adaptivetesting
 
 The idea is that every user has an unknown, real "ability score". The goal is to estimate this real ability score by asking questions that will give the most information in terms of the real ability score. The ability score is updated with various methods such as Maximum Likelihood Estimation...
 
@@ -16,7 +18,7 @@ There are also many kinds of models each with different parameters. The most com
 
 1PL is just $b$, 2PL is just $a$ and $b$.
 
-For MacFAST we are starting off with a 1PL model. The question difficulty is given as the proportion of students who answered correctly (or incorrectly) in the past. To convert this to the correct *b* for the model we have. $b = \theta_m - \ln(\frac{p}{1 - p})$ where $\theta_m$ is the mean ability score for the "population"
+For MacFAST we are starting off with a 1PL model. The question difficulty is given as the proportion of students who answered correctly (or incorrectly) in the past. To convert this to the correct *b* for the model we have. $b = \theta_m - \ln(\frac{p}{1 - p})$ where $\theta_m$ is the mean ability score for the "population". This was derived from $P[\textnormal{correct} \mid \theta] = (1 + e^{-(\theta_m - b)})^{-1}$. We start off with the assumption $\theta_m = $.
 
 ### Components of CAT
 1. Item bank calibrated with IRT
