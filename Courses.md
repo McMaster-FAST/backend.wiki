@@ -1,5 +1,9 @@
+
 ## Create Course
+
 Creates course based on provided params.
+
+<details>
 
 ### Authentication
 Currently only requires session cookie.
@@ -8,11 +12,11 @@ Once we have proper auth roles it should be limited elevated roles only.
 
 ### URL
 `POST /api/courses/`
-	
+
 ### Request Form Data
 | Parameter |   Type  | Description | Requirement Type | Example |
 | --- | --- | --- | --- | --- |
-| name | string | Display name of the course | Required | Introductory Chemistry II |
+| name | string | Display name of the course | Required | Introductory Chemistry ii |
 | code | string | McMaster's official course code | Required | CHEM 1AA3 |
 | description | string | McMaster's official course description | Required | A discussion of organic chem... |
 | year | string | Year the course is being run | Required | 2025 |
@@ -50,8 +54,13 @@ Vary: Accept
 
 ***
 
+</details>
+
 ## Index Courses
+
 Shows all courses belonging to a user OR all courses if the user is an admin.
+
+<details>
 
 ### Authentication
 Requires session cookie.
@@ -99,8 +108,13 @@ None.
 
 ***
 
+</details>
+
 ## Course Details
+
 Shows specific course details, units and subtopics.
+
+<details>
 
 ### Authentication
 Requires session cookie.
@@ -208,8 +222,13 @@ Vary: Accept
 
 ***
 
+</details>
+
 ## Update Course
+
 Updates specific course.
+
+<details>
 
 ### Authentication
 Requires session cookie.
@@ -254,8 +273,13 @@ PUT (replaces entire course) or PATCH (partial update)
 
 ***
 
+</details>
+
 ## Delete Course
+
 Destroys specific course.
+
+<details>
 
 ### Authentication
 Requires session cookie.
@@ -270,3 +294,5 @@ None.
 None.
 
 ***
+
+</details>
