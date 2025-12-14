@@ -120,7 +120,7 @@ Shows specific course details, units and subtopics.
 Requires session cookie.
 
 ### URL
-`GET /api/courses/:course_id`
+`GET /api/courses/:course_id/`
 
 ### Request Form Data
 None.
@@ -235,7 +235,7 @@ Requires session cookie.
 
 ### URL
 PUT (replaces entire course) or PATCH (partial update) 
-`/api/courses/:course_id`
+`/api/courses/:course_id/`
 
 ### Request Form Data
 | Parameter |   Type  | Description | PUT | PATCH | Example |
@@ -285,7 +285,7 @@ Destroys specific course.
 Requires session cookie.
 
 ### URL
-`DELETE /api/courses/:course_id`
+`DELETE /api/courses/:course_id/`
 
 ### Request Form Data
 None.
