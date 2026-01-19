@@ -9,9 +9,9 @@
 
 > | name      |  type     | data type               | description                                                           |
 > |-----------|-----------|-------------------------|-----------------------------------------------------------------------|
-> | course_code     |  required | String  | The code of the course to upload the questions to (CHEM 1AA3, COMPSCI 2C03, etc.)  |
-> | course_year     |  required | Integer | The year the course is offered in   |
-> | course_semester |  required | String  | The semester the course is offered in: WINTER, SPRING, SUMMER, FALL, MULTI-TERM  |
+> | course.code     |  required | String  | The code of the course to upload the questions to (CHEM 1AA3, COMPSCI 2C03, etc.)  |
+> | course.year     |  required | Integer | The year the course is offered in   |
+> | course.semester |  required | String  | The semester the course is offered in: WINTER, SPRING, SUMMER, FALL, MULTI-TERM  |
 > | create_requried |  not required| Boolean | Whether or not to insert units and subtopics for questions if they do not already exist.  |
 
 
