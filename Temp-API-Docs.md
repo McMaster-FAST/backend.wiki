@@ -16,6 +16,7 @@ GET | `api/courses/:course_code/units/` | Nested: List units in this course
 POST | `api/courses/:course_code/units/` | Nested: Create a unit in this course
 GET | `api/courses/:course_code/enrolments/` | List students specifically in this course
 POST | `api/courses/:course_code/enrolments/` | Enrol a student in this course
+GET | `api/courses/:course_code/questions/` | List questions linked to this course
 
 # Units API
 Method | Endpoint | Description
