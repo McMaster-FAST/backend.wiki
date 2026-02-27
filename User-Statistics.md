@@ -9,7 +9,6 @@
 ### Where these metrics are displayed
 course:
 - global XP bar
-- completion
 
 unit:
 - unit XP bar
