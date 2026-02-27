@@ -10,8 +10,10 @@
 course:
 - global XP bar
 - completion
+
 unit:
 - unit XP bar
 - completion bar
-subtopic
+
+subtopic:
 - ability score bar
