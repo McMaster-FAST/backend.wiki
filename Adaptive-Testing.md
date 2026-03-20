@@ -1,34 +1,11 @@
-## Overview
+We are using the Rasch Model. There is 1 parameter for questions (items), which is the _difficulty_. This _difficulty_ is supposed to be the number of std deviations away from the mean the question's "hardness" is. So it spans from -3 to 3 since that is close enough to 100% of all questions.
 
-We are using the python library `adaptivetesting`
-*  **PyPi:** https://pypi.org/project/adaptivetesting 
-* **GitHub:** https://github.com/condecon/adaptivetesting
 
-The idea is that every user has an unknown, real "ability score". The goal is to estimate this real ability score by asking questions that will give the most information in terms of the real ability score. The ability score is updated with various methods such as Maximum Likelihood Estimation...
+- Questions can be skipped a limited number of times before requiring an answer
+- A certain number of questions must be shown since a question was last skipped for it to be shown to the user next.
+- Questions can be seen a limited number of times (configurable to 1 as well)
+- Questions are chosen from a "window" of difficulty around the user's estimated score. If there are no suitable questions within this window, the user is prompted to increase the size of the window. If the user chooses to, it will increase until at least a single question becomes available
+- If the user's variance falls below a certain threshold they are prompted ONCE to stop studying this subtopic if they are happy with their score
 
-There are also many kinds of models each with different parameters. The most common are 1PL, 2PL and 3PL.
+I don't think I missed anything
 
-**3PL**. Each question has parameters: 
- * $a$: Discrimination - Essentially how much information you get from a response. High discrimination means it is easy to tell the user's ability from this question.
- * $b$: Difficulty - A $\theta$ (ability score) such that a user with that ability score has a 50% chance of getting it right.
- * $c$: Guessing - Self-explanatory. The probability a user answers correctly based on chance alone. 
-
-1PL is just $b$, 2PL is just $a$ and $b$.
-
-For MacFAST we are starting off with a 1PL model. The question difficulty is given as the proportion of students who answered correctly (or incorrectly) in the past. To convert this to the correct *b* for the model we have. $b = \theta_m - \ln(\frac{p}{1 - p})$ where $\theta_m$ is the mean ability score for the "population". This was derived from $P[\textnormal{correct} \mid \theta] = (1 + e^{-(\theta_m - b)})^{-1}$. We start off with the assumption $\theta_m = 0$.
-
-### Components of CAT
-1. Item bank calibrated with IRT
-2. Ability score starting point (Typically 0)
-3. Item selection algorithm
-4. Scoring method
-5. Termination criterion
-
-## Item Selection Algorithm
-TODO if we care about this
-
-## Scoring Method
-TODO if we care about this
-
-## Minimal Example
-[[CAT-Example]]
